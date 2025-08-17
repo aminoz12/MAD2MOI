@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mad2Moi - Trouvez Votre Âme Sœur</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="logo.png" alt="Mad2Moi Logo" class="logo-img">
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active">Accueil</a>
+                <a href="#about" class="nav-link">À Propos</a>
+                <a href="#features" class="nav-link">Fonctionnalités</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-buttons">
+                <button class="btn btn-secondary">Se Connecter</button>
+                <button class="btn btn-primary">Commencer</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Trouvez Votre Âme Sœur
+                    <span class="gradient-text">Aujourd'hui</span>
+                </h1>
+                <p class="hero-description">
+                    Rejoignez des millions de personnes qui découvrent des connexions significatives. 
+                    Notre algorithme de correspondance avancé vous aide à trouver quelqu'un qui vous comprend vraiment.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-large">
+                        <i class="fas fa-user-plus"></i>
+                        Créer un Profil
+                    </button>
+                    <button class="btn btn-outline btn-large">
+                        <i class="fas fa-play"></i>
+                        Comment Ça Marche
+                    </button>
+                </div>
+                <div class="download-buttons">
+                    <a href="#" class="btn btn-app btn-ios">
+                        <i class="fab fa-apple"></i>
+                        <div class="btn-text">
+                            <span class="small-text">Télécharger sur</span>
+                            <span class="large-text">App Store</span>
+                        </div>
+                    </a>
+                    <a href="#" class="btn btn-app btn-android">
+                        <i class="fab fa-google-play"></i>
+                        <div class="btn-text">
+                            <span class="small-text">Disponible sur</span>
+                            <span class="large-text">Google Play</span>
+                        </div>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">+95 000</span>
+                        <span class="stat-label">Utilisateurs Actifs</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">150K+</span>
+                        <span class="stat-label">Correspondances Réussies</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">95%</span>
+                        <span class="stat-label">Taux de Réussite</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-cards">
+                    <div class="profile-card card-1">
+                        <div class="card-header">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&h=150&fit=crop&crop=face" alt="Sarah, 28">
+                            <div class="online-indicator"></div>
+                        </div>
+                        <div class="card-info">
+                            <h4>Sarah, 28</h4>
+                            <div class="card-tags">
+                                <span class="tag hobby">🏔️ Randonnée</span>
+                                <span class="tag orientation">Hétérosexuelle</span>
+                            </div>
+                            <p class="looking-for">💕 Relation sérieuse</p>
+                        </div>
+                    </div>
+                    <div class="profile-card card-2">
+                        <div class="card-header">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face" alt="Mike, 30">
+                            <div class="online-indicator"></div>
+                        </div>
+                        <div class="card-info">
+                            <h4>Mike, 30</h4>
+                            <div class="card-tags">
+                                <span class="tag hobby">🎵 Musique</span>
+                                <span class="tag orientation">Hétérosexuel</span>
+                            </div>
+                            <p class="looking-for">🎯 Relation sérieuse</p>
+                        </div>
+                    </div>
+                    <div class="profile-card card-3">
+                        <div class="card-header">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face" alt="Emma, 26">
+                            <div class="online-indicator"></div>
+                        </div>
+                        <div class="card-info">
+                            <h4>Emma, 26</h4>
+                            <div class="card-tags">
+                                <span class="tag hobby">🎨 Art</span>
+                                <span class="tag orientation">Bisexuelle</span>
+                            </div>
+                            <p class="looking-for">🌟 Relation sérieuse</p>
+                        </div>
+                    </div>
+                    <div class="profile-card card-4">
+                        <div class="card-header">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop&crop=face" alt="Sophie, 29">
+                            <div class="online-indicator"></div>
+                        </div>
+                        <div class="card-info">
+                            <h4>Sophie, 29</h4>
+                            <div class="card-tags">
+                                <span class="tag hobby">📚 Lecture</span>
+                                <span class="tag orientation">Lesbienne</span>
+                            </div>
+                            <p class="looking-for">💕 Relation sérieuse</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Pourquoi Choisir Mad2Moi ?</h2>
+                <p>Découvrez ce qui fait de nous la plateforme de rencontres leader</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Correspondance Intelligente</h3>
+                    <p>Notre algorithme alimenté par l'IA apprend vos préférences et trouve des correspondances compatibles basées sur la personnalité, les intérêts et les valeurs.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Sûr et Sécurisé</h3>
+                    <p>Votre vie privée et votre sécurité sont nos priorités absolues. Nous utilisons des systèmes de cryptage et de vérification avancés pour vous protéger.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile First</h3>
+                    <p>Connectez-vous avec des correspondances potentielles partout, à tout moment avec notre plateforme optimisée mobile qui fonctionne parfaitement sur tous les appareils.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Centré sur la Communauté</h3>
+                    <p>Rejoignez une communauté diversifiée d'individus partageant les mêmes idées qui sont sérieux dans leur recherche de relations significatives.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Témoignages Féminins</h3>
+                    <p>Découvrez les histoires inspirantes de femmes qui ont trouvé l'amour véritable grâce à notre plateforme. Des témoignages authentiques qui parlent d'eux-mêmes.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>Garantie de Satisfaction</h3>
+                    <p>Nous sommes tellement confiants dans notre service que nous offrons une garantie de satisfaction. Si vous n'êtes pas satisfait, nous vous remboursons.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2>Comment Ça Marche</h2>
+                <p>Commencer est simple et amusant</p>
+            </div>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Créez Votre Profil</h3>
+                        <p>Inscrivez-vous et construisez un profil authentique qui met en valeur votre personnalité, vos intérêts et ce que vous recherchez.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Découvrez des Correspondances</h3>
+                        <p>Parcourez des profils soigneusement sélectionnés et laissez notre algorithme intelligent vous suggérer des correspondances compatibles.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Commencez à Vous Connecter</h3>
+                        <p>Envoyez des messages, partagez des intérêts et construisez des connexions significatives avec des personnes qui vous comprennent vraiment.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Prêt à Trouver l'Amour ?</h2>
+                <p>Rejoignez des milliers de couples heureux qui ont trouvé leur âme sœur sur Mad2Moi</p>
+                <button class="btn btn-primary btn-large">
+                    <i class="fas fa-heart"></i>
+                    Commencez Votre Voyage
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo-container">
+                            <div class="logo-dots"></div>
+                            <div class="logo-text">
+                                <span class="logo-mad">Mad</span>
+                                <span class="logo-number">2</span>
+                                <span class="logo-moi">Moi</span>
+                            </div>
+                            <div class="logo-heart"></div>
+                        </div>
+                    </div>
+                    <p>Connecter les cœurs, une correspondance à la fois.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Entreprise</h4>
+                    <ul>
+                        <li><a href="#">À Propos de Nous</a></li>
+                        <li><a href="#">Carrières</a></li>
+                        <li><a href="#">Presse</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Centre d'Aide</a></li>
+                        <li><a href="#">Conseils de Sécurité</a></li>
+                        <li><a href="#">Contactez-Nous</a></li>
+                        <li><a href="#">Directives de la Communauté</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Légal</h4>
+                    <ul>
+                        <li><a href="#">Politique de Confidentialité</a></li>
+                        <li><a href="#">Conditions d'Utilisation</a></li>
+                        <li><a href="#">Politique des Cookies</a></li>
+                        <li><a href="#">RGPD</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Mad2Moi. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
